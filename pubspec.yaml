@@ -1,0 +1,15 @@
+name: bottom_navy_bar_plus
+description: Flutter 升级 3.35.7 之后，对 bottom_navy_bar 插件的升级（After Flutter upgrade 3.35.7, the upgrade of bottom_navy_bar plugins.）。
+version: 8.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.35.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
